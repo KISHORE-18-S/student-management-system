@@ -1,0 +1,18 @@
+# Backend
+backend/target/
+*.iml
+.idea/
+.vscode/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Secrets - never commit these
+.env
+.env.local
+*.pem
+
+# OS
+.DS_Store
+Thumbs.db
